@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://b0mdvp6gjqh6q"]
+
+[ext_resource type="Script" uid="uid://bh3jj4pwjhfkm" path="res://examples/circle_to_cirle.gd" id="1_hvg83"]
+
+[node name="CircleToCircle" type="Node2D"]
+script = ExtResource("1_hvg83")

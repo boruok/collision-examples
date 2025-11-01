@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://kukoqud63cml"]
+
+[ext_resource type="Script" uid="uid://bpwmkblytvmv4" path="res://examples/ground_collision.gd" id="1_coqbq"]
+
+[node name="GroundCollision" type="Node2D"]
+script = ExtResource("1_coqbq")

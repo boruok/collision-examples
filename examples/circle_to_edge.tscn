@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cw2g1q2qcwjo8"]
+
+[ext_resource type="Script" uid="uid://c3ir2b0q4b461" path="res://examples/circle_to_edge.gd" id="1_3k1ax"]
+
+[node name="CircleToEdge" type="Node2D"]
+script = ExtResource("1_3k1ax")

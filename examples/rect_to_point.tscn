@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cnklhhgsf24h5"]
+
+[ext_resource type="Script" uid="uid://dp115qm6nkyft" path="res://examples/rect_to_point.gd" id="1_ghmt5"]
+
+[node name="RectangleToPoint" type="Node2D"]
+script = ExtResource("1_ghmt5")

@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dbww1rk321iux"]
+
+[ext_resource type="Script" uid="uid://dijtrewsuefhj" path="res://examples/grid.gd" id="1_51xl3"]
+
+[node name="Grid" type="Node2D"]
+script = ExtResource("1_51xl3")

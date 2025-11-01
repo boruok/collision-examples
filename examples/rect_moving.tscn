@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://cd3kdloq5ys8m"]
+
+[ext_resource type="Script" uid="uid://c7oipsldpoi3d" path="res://examples/rect_moving.gd" id="1_rvtdo"]
+
+[node name="RectangleMoving" type="Node2D"]
+script = ExtResource("1_rvtdo")

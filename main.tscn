@@ -1,0 +1,55 @@
+[gd_scene load_steps=10 format=3 uid="uid://o60crydj8354"]
+
+[ext_resource type="Script" uid="uid://berrrm0ixoku" path="res://main.gd" id="1_kek77"]
+[ext_resource type="PackedScene" uid="uid://cw2g1q2qcwjo8" path="res://examples/circle_to_edge.tscn" id="2_4c57u"]
+[ext_resource type="PackedScene" uid="uid://cyuaosc6mbu02" path="res://examples/circle_to_point.tscn" id="3_efxa6"]
+[ext_resource type="PackedScene" uid="uid://cnklhhgsf24h5" path="res://examples/rect_to_point.tscn" id="4_dg77c"]
+[ext_resource type="PackedScene" uid="uid://b0fqiw6cxekuf" path="res://examples/rect_to_rect.tscn" id="5_ycdy4"]
+[ext_resource type="PackedScene" uid="uid://cd3kdloq5ys8m" path="res://examples/rect_moving.tscn" id="6_w48qg"]
+[ext_resource type="PackedScene" uid="uid://cdxpir4hp6olg" path="res://examples/rect_multiple.tscn" id="7_vivmo"]
+[ext_resource type="PackedScene" uid="uid://kukoqud63cml" path="res://examples/ground_collision.tscn" id="8_2cqfq"]
+[ext_resource type="PackedScene" uid="uid://dbww1rk321iux" path="res://examples/grid.tscn" id="9_yaehf"]
+
+[node name="Main" type="Node"]
+script = ExtResource("1_kek77")
+_examples = Array[PackedScene]([ExtResource("3_efxa6"), ExtResource("2_4c57u"), ExtResource("4_dg77c"), ExtResource("5_ycdy4"), ExtResource("6_w48qg"), ExtResource("7_vivmo"), ExtResource("8_2cqfq"), ExtResource("9_yaehf")])
+
+[node name="UI" type="Control" parent="."]
+z_index = 1
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+metadata/_edit_lock_ = true
+
+[node name="TitleLabel" type="Label" parent="UI"]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 40.0
+grow_horizontal = 2
+text = "Title"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="NextButton" type="Button" parent="UI"]
+layout_mode = 1
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -49.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = 35.0
+grow_horizontal = 0
+text = "Next"
+
+[node name="PrevButton" type="Button" parent="UI"]
+layout_mode = 0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 47.0
+offset_bottom = 35.0
+text = "Prev"
